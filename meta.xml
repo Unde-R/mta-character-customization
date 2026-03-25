@@ -1,0 +1,12 @@
+<meta>
+    <script src="g_clothes.lua" type="shared" cache="false" />
+    <script src="server.lua" type="server" cache="false" />
+    <script src="client.lua" type="client" cache="false" />
+    <export function="renderCharacterCustomization" type="client" />
+    <export function="resetCharacterCustomization" type="client" />
+    <export function="getCreationClothes" type="client" />
+    <export function="loadCharacter" type="server" />
+    <file src="textures/**/*.png" />
+    <file src="sounds/*.mp3" />
+    <file src="img/*.png" />
+</meta>
